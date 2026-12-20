@@ -1,5 +1,12 @@
 {
   "MD033": {
-    "allowed_elements": ["figure", "figcaption", "img", "br", "a"]
-  }
+    "allowed_elements": [
+      "figure",
+      "figcaption",
+      "img",
+      "br",
+      "a"
+    ]
+  },
+  "MD013": false
 }
